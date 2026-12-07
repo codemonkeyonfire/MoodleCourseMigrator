@@ -1,0 +1,6 @@
+[02-Dec-2026 23:28:24 UTC] PHP Deprecated:  Method ReflectionMethod::setAccessible() is deprecated since 8.5, as it has no effect since PHP 8.1 in Command line code on line 1
+[03-Dec-2026 02:54:54 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 1 12 values for 13 columns in Command line code:1
+Stack trace:
+#0 Command line code(1): PDO->prepare()
+#1 {main}
+  thrown in Command line code on line 1
